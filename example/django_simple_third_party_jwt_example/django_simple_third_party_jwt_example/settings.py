@@ -189,7 +189,7 @@ JWT_3RD_PREFIX = 'api'
 VALID_REGISTER_DOMAINS = ['gmail.com', 'outlook.com', 'hotmail.com', 'live.com']
 
 # =====================
-# Credentials: put your own in the environment (see "Getting credentials" in the README).
+# Credentials: put your own in the environment (see "Getting credentials" in docs/setup.md).
 # Each one that is not set falls back to the package's shared demo app, with a start-up warning.
 # None of them is written here, so there is no second copy of the demo values to keep in step.
 for _name in ("SOCIAL_GOOGLE_CLIENT_ID", "SOCIAL_MICROSOFT_CLIENT_ID", "SOCIAL_MICROSOFT_CLIENT_SECRET"):

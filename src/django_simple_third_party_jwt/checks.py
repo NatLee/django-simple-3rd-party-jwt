@@ -57,7 +57,7 @@ def check_microsoft_credentials(app_configs: Any, **kwargs: Any) -> List[checks.
             f"Microsoft sign-in is not set up: not set: {', '.join(missing)}.",
             hint=(
                 f"Register an app at {jwt_settings.AZURE_APP_REGISTRATIONS_PAGE} and set both "
-                "(README: Getting credentials). Only using Google? Add "
+                "(docs/setup.md in the GitHub repository: Getting credentials). Only using Google? Add "
                 "'django_simple_third_party_jwt.W002' to SILENCED_SYSTEM_CHECKS."
             ),
             id="django_simple_third_party_jwt.W002",

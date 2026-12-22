@@ -103,7 +103,7 @@ class CustomUserModelTests(TestCase):
         self.assertEqual(response.context["access_token"], "")
 
     def test_an_administrator_can_link_the_sign_in_to_the_existing_account(self):
-        """The README's steps: add a SocialAccount in the admin with the provider and ID from the log."""
+        """The steps in docs/troubleshooting.md: add a SocialAccount in the admin with the provider and ID from the log."""
         existing = EmailUser.objects.create_user("alice@gmail.com")
         with self.assertLogs(ACCOUNTS_LOGGER, "WARNING"):
             self.assertEqual(self.google_login(sub="google-sub-2").status_code, 401)

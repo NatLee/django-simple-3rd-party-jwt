@@ -1,5 +1,7 @@
 include pyproject.toml
 include *.md
+# The tests read the docs pages, so the sdist carries them too.
+recursive-include docs *.md
 include *.sh
 include *.ps1
 include LICENSE

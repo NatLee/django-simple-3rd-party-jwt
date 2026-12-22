@@ -25,7 +25,7 @@ class SocialAccountAdmin(admin.ModelAdmin):
     search_fields = _user_search_fields + ["provider", "unique_id"]
 
     def get_readonly_fields(self, request, obj=None):
-        # 新增時可以填 unique_id，管理員才能把社群登入手動連到既有使用者（README 有步驟）；
+        # 新增時可以填 unique_id，管理員才能把社群登入手動連到既有使用者（docs/troubleshooting.md 有步驟）；
         # 存好之後就不能改。
         return () if obj is None else ("unique_id",)
 
