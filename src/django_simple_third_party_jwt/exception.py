@@ -32,7 +32,7 @@ class EmailTakenError(LoginRefused):
     """The user model logs in with the e-mail address, and another user already has it.
 
     The package does not merge accounts by address; an administrator can link the sign-in to
-    that user by hand (README: "Linking a sign-in to an existing account").
+    that user by hand (docs/troubleshooting.md: "Linking a sign-in to an existing account").
     """
 
     default_detail = (

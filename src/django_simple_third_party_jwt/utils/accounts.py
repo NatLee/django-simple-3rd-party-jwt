@@ -79,7 +79,7 @@ def get_or_create_social_user(
             logger.warning(
                 "%s Not signing in %s account [%s]: its address `%s` belongs to user pk=%s (%s), who is "
                 "not linked to it. To link them, add a SocialAccount for that user with provider %r and "
-                "unique ID %r (README: Linking a sign-in to an existing account).",
+                "unique ID %r (docs/troubleshooting.md in the GitHub repository: Linking a sign-in to an existing account).",
                 tag, provider, unique_id, email, existing.pk, existing.get_username(), provider, unique_id,
             )
             raise EmailTakenError
